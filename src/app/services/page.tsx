@@ -5,6 +5,7 @@ import { PageHero } from "@/components/page-hero";
 import { Reveal, Icon, SectionHeading } from "@/components/ui";
 import { listServices } from "@/lib/content";
 import { cn } from "@/lib/utils";
+import { IconPanel } from "@/components/media-panel";
 
 export const dynamic = "force-dynamic";
 
@@ -25,6 +26,7 @@ export default async function ServicesPage() {
           {services.map((s, i) => (
             <Reveal key={s.id}>
               <article
+                id={"s-" + s.id}
                 className={cn(
                   "grid items-start gap-8 lg:grid-cols-2 lg:gap-14",
                   i % 2 === 1 && "lg:[&>*:first-child]:order-2"
@@ -40,6 +42,7 @@ export default async function ServicesPage() {
                       <Icon name={s.icon} size={26} />
                     </span>
                   </span>
+                  <IconPanel icon={s.icon} className="mt-6 aspect-[16/9] max-w-md" />
                   <h2 className="font-display mt-5 text-3xl font-bold leading-snug text-ink-900">{s.title}</h2>
                   <p className="mt-4 text-[15px] leading-9 text-muted">{s.paragraph}</p>
                   {Array.isArray(s.audience) && (s.audience as string[]).length > 0 ? (
