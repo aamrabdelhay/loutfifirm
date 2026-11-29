@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Menu, X, Scale, ArrowLeft, Globe2 } from "lucide-react";
+import { Menu, X, ArrowLeft, Globe2 } from "lucide-react";
 import { NAV_LINKS } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 import { LANGUAGE_OPTIONS, NAV_LABELS, useSiteLanguage } from "@/components/site-language";
@@ -70,8 +70,8 @@ export function SiteHeader({ siteName, siteNameEn, tagline, headerCta }: HeaderP
       <div className="container-x">
         <div className="flex items-center justify-between gap-4 h-[4.5rem]">
           <Link href="/" className="flex items-center gap-3 group min-w-0">
-            <span className="relative grid place-items-center size-11 shrink-0 rotate-45 rounded-[10px] border border-steel-400/60 bg-gradient-to-br from-steel-400/25 to-transparent transition-transform duration-500 group-hover:rotate-[135deg]">
-              <Scale className="-rotate-45 text-steel-300 transition-transform duration-500 group-hover:-rotate-[135deg]" size={20} strokeWidth={1.6} />
+            <span className="relative grid place-items-center size-11 shrink-0 overflow-hidden rounded-xl bg-[#F7F5F0] ring-1 ring-white/20 transition-transform duration-300 group-hover:scale-105">
+              <img src="/loutfi-mark.svg" alt="شعار مكتب لوتفي للمحاماة" className="h-full w-full object-contain p-0.5" />
             </span>
             <span className="leading-tight min-w-0">
               <span className="block font-display font-bold text-lg text-steel-100 truncate">
