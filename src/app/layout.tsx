@@ -24,6 +24,14 @@ export async function generateMetadata(): Promise<Metadata> {
   const suffix = path === "/" ? "" : path;
   return {
     metadataBase: new URL(SITE_URL),
+    manifest: "/manifest.webmanifest",
+    icons: {
+      icon: [{ url: "/loutfi-icon.svg", type: "image/svg+xml" }],
+      shortcut: ["/loutfi-icon.svg"],
+      apple: [{ url: "/loutfi-icon.svg", type: "image/svg+xml" }],
+    },
+    applicationName: "Loutfi Law Firm",
+    appleWebApp: { capable: true, title: "Loutfi", statusBarStyle: "default" },
     title: "أ.د/ حسام لطفي — مكتب المحاماة والاستشارات القانونية",
     description: "أستاذ القانون المدني ومحامٍ بالنقض وخبير الملكية الفكرية المعتمد لدى WIPO واليونسكو — أكثر من 40 عامًا في خدمة العدالة والعلم القانوني.",
     alternates: {
