@@ -63,15 +63,13 @@ export function SiteFooter({ content }: { content: SiteContent }) {
                   </div>
                 </li>
               ))}
-              {true ? (
-                <li className="flex gap-3">
+              <li className="flex gap-3">
                   <Smartphone size={16} className="mt-0.5 shrink-0 text-steel-400" />
                   <div className="min-w-0">
                     <span className="mb-0.5 block text-xs text-[#aebad0]">محمول المكتب</span>
                     <span className="break-words text-[#e8edf6]" dir="ltr">01222411292</span>
                   </div>
                 </li>
-              ) : null}
               <li className="flex gap-3">
                 <Clock size={16} className="mt-0.5 shrink-0 text-steel-400" />
                 <span className="min-w-0 leading-6">{contact.hours}</span>
