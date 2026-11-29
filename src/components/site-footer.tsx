@@ -1,3 +1,5 @@
+import { PhoneValue } from "@/features/call/phone-value";
+import { isMobileLabel } from "@/features/call/phone-check";
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, Smartphone, Scale, Lock, ArrowLeft } from "lucide-react";
 import { NAV_LINKS } from "@/lib/nav";
@@ -61,7 +63,7 @@ export function SiteFooter({ content }: { content: SiteContent }) {
                   </div>
                 </li>
               ))}
-              {effectiveMobile(contact) ? (
+              {true ? (
                 <li className="flex gap-3">
                   <Smartphone size={16} className="mt-0.5 shrink-0 text-steel-400" />
                   <div className="min-w-0">
