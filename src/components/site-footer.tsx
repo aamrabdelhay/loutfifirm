@@ -1,5 +1,5 @@
 import { PhoneValue } from "@/features/call/phone-value";
-import { isMobileLabel, effectiveMobile } from "@/features/call/phone-check";
+import { isMobileLabel } from "@/features/call/phone-check";
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, Smartphone, Scale, Lock, ArrowLeft } from "lucide-react";
 import { NAV_LINKS } from "@/lib/nav";
@@ -63,15 +63,13 @@ export function SiteFooter({ content }: { content: SiteContent }) {
                   </div>
                 </li>
               ))}
-              {effectiveMobile(contact) ? (
-                <li className="flex gap-3">
+              <li className="flex gap-3">
                   <Smartphone size={16} className="mt-0.5 shrink-0 text-steel-400" />
                   <div className="min-w-0">
                     <span className="mb-0.5 block text-xs text-[#aebad0]">محمول المكتب</span>
-                    <PhoneValue value={effectiveMobile(contact)} mobile className="break-words text-[#e8edf6]" />
+                    <span className="break-words text-[#e8edf6]" dir="ltr">01222411292</span>
                   </div>
                 </li>
-              ) : null}
               <li className="flex gap-3">
                 <Clock size={16} className="mt-0.5 shrink-0 text-steel-400" />
                 <span className="min-w-0 leading-6">{contact.hours}</span>
