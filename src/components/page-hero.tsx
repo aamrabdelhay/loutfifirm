@@ -1,37 +1,32 @@
 import Link from "next/link";
-import { ChevronLeft } from "lucide-react";
 import { Reveal } from "./ui";
 
 export function PageHero({
-  label,
-  title,
-  description,
-  crumb,
+  label, title, description, crumb, image,
 }: {
-  label: string;
-  title: string;
-  description?: string;
-  crumb: string;
+  label: string; title: string; description?: string; crumb: string; image?: string;
 }) {
   return (
-    <section className="ink-surface page-hero pt-36 pb-16 md:pt-44 md:pb-20">
+    <section className="page-hero relative isolate bg-ink-900 pt-32 pb-14 md:pt-40 md:pb-20">
+      {image ? <>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={image} alt="" className="absolute inset-0 -z-20 size-full object-cover" />
+        <div className="absolute inset-0 -z-10 bg-ink-950/70" />
+      </> : null}
       <div className="container-x">
         <Reveal>
-          <div className="crumbs flex items-center gap-1.5 mb-5">
-            <Link href="/" className="hover:text-steel-300 transition-colors">الرئيسية</Link>
-            <ChevronLeft size={14} className="text-steel-500" />
-            <span className="text-steel-300">{crumb}</span>
+          <div className="crumbs mb-6 flex items-center gap-2 text-xs !text-white/60">
+            <Link href="/" className="transition-colors hover:text-white">الرئيسية</Link>
+            <span aria-hidden="true">/</span>
+            <span className="text-white/90">{crumb}</span>
           </div>
-          <span className="section-label on-dark">{label}</span>
-          <h1 className="font-display text-4xl md:text-6xl font-bold text-steel-100 mt-3 leading-[1.3]">
-            {title}
-          </h1>
-          {description ? (
-            <p className="mt-5 max-w-3xl text-[#c6cfdf] text-base md:text-lg leading-8">{description}</p>
-          ) : null}
+          <div className="rule-t">
+            <span className="kicker block text-gold">{label}</span>
+            <h1 className="mt-3 max-w-4xl text-3xl font-light leading-[1.35] text-white md:text-5xl md:leading-[1.3]">{title}</h1>
+            {description ? <p className="mt-5 max-w-3xl text-base leading-8 text-white/75 md:text-lg">{description}</p> : null}
+          </div>
         </Reveal>
       </div>
-      <div className="absolute -bottom-px inset-x-0 h-px bg-gradient-to-l from-transparent via-steel-500/50 to-transparent" />
     </section>
   );
 }
