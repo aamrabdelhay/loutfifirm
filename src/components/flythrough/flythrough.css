@@ -1,0 +1,41 @@
+/* Scoped to .lf-fly only. Nothing global. Remove this file + folder to roll back. */
+.lf-fly{--u:1;position:relative;background:#04070f;color:#f3f1ea;font-family:var(--font-tajawal),Tajawal,Cairo,sans-serif;direction:rtl}
+.lf-fly *{box-sizing:border-box}
+.lf-fly.lf-3d{height:760vh}
+.lf-fly .lf-stage{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden}
+.lf-fly .lf-bg{position:absolute;inset:0;background:radial-gradient(90% 50% at 50% 100%,#2b2466 0%,transparent 70%),radial-gradient(100% 60% at 50% 20%,#122848 0%,#060c18 60%,#03060d)}
+.lf-fly canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.lf-fly .lf-scene{position:absolute;inset:0;overflow:hidden;perspective:800px;perspective-origin:50% 45%}
+.lf-fly .lf-world{position:absolute;inset:0;transform-style:preserve-3d}
+.lf-fly .lf-it{direction:ltr;position:absolute;left:50%;top:50%;transform-style:preserve-3d;will-change:transform,opacity}
+.lf-fly .lf-it>div{position:absolute;direction:rtl}
+.lf-fly .lf-glass{background:linear-gradient(135deg,#ffffff2e,#9bb4ff14 45%,#c9a0ff1f);border:1px solid #ffffff3d;border-radius:26px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 0 60px #6f8cff30,inset 0 0 40px #ffffff10;overflow:hidden}
+.lf-fly .lf-shard{opacity:.55;background:linear-gradient(120deg,#7ec8ff55,#c58bff44 40%,#ff8fc844 70%,#7ef0d033);border:1px solid #ffffff44;border-radius:22px}
+.lf-fly .lf-big{font:800 46px/1.15 var(--font-tajawal),Tajawal,sans-serif;text-shadow:0 0 40px #8fb0ff66;margin:4px 0}
+.lf-fly .lf-sub{font:700 15px var(--font-amiri),Amiri,serif;color:#c3cfe4}
+.lf-fly .lf-badge{display:inline-block;border:1px solid #ffffff40;border-radius:99px;padding:6px 14px;font:700 11px Cairo,Tajawal,sans-serif;background:#0a1426aa;margin-bottom:10px}
+.lf-fly .lf-lst{list-style:none;padding:0;margin:12px 0 0}
+.lf-fly .lf-lst li{font:500 14px/1.5 Cairo,Tajawal,sans-serif;padding:5px 0;color:#e7ebf1}
+.lf-fly .lf-lst li::before{content:'◆ ';color:#9fb0c6}
+.lf-fly .lf-lst b{display:block;font:700 16px Tajawal,sans-serif;color:#fff}
+.lf-fly .lf-lst span{color:#c3cfe4;font:500 12.5px/1.6 Cairo,Tajawal,sans-serif}
+.lf-fly .lf-sts{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px}
+.lf-fly .lf-sts div{background:#ffffff12;border:1px solid #ffffff2a;border-radius:16px;padding:14px}
+.lf-fly .lf-sts b{display:block;font:700 40px var(--font-amiri),Amiri,serif}
+.lf-fly .lf-sts span{font:600 12px Cairo,Tajawal,sans-serif;color:#c3cfe4}
+.lf-fly .lf-sv{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid #ffffff22}
+.lf-fly .lf-sv i{font:700 13px Cairo,sans-serif;color:#9fb0c6;font-style:normal}
+.lf-fly .lf-sv b{display:block;font:700 15px Tajawal,sans-serif}
+.lf-fly .lf-sv span{font:500 11.5px/1.6 Cairo,Tajawal,sans-serif;color:#c3cfe4}
+.lf-fly .lf-cta{display:inline-block;background:#f4f4f1;color:#060e1a;border-radius:14px;padding:12px 22px;font:800 14px Cairo,sans-serif;margin:12px 0 0 8px;text-decoration:none}
+.lf-fly .lf-cta.o{background:transparent;color:#fff;border:1px solid #ffffff66}
+.lf-fly .lf-top{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 14px;direction:rtl}
+.lf-fly .lf-pill{border:1px solid #ffffff55;border-radius:99px;padding:8px 18px;font:700 12px Cairo,sans-serif;background:#ffffff14;color:#fff;text-decoration:none;backdrop-filter:blur(8px)}
+.lf-fly .lf-flash{position:absolute;inset:0;z-index:15;background:radial-gradient(circle at 50% 45%,#fff,#bcd2ff 40%,transparent 75%);opacity:0;mix-blend-mode:screen;pointer-events:none}
+.lf-fly .lf-vig{position:absolute;inset:0;z-index:14;background:radial-gradient(120% 90% at 50% 50%,transparent 55%,#000b);pointer-events:none}
+.lf-fly .lf-hint{position:absolute;bottom:18px;left:0;right:0;text-align:center;z-index:20;font:600 11px Cairo,sans-serif;color:#9fb0c6;letter-spacing:.1em}
+.lf-fly .lf-skip{position:absolute;top:60px;right:14px;z-index:25;font:600 11px Cairo,sans-serif;color:#cfd8e6;text-decoration:underline;background:none;border:0;cursor:pointer}
+/* static fallback: reduced motion / low-end / no 3D / error */
+.lf-fly.lf-static{height:auto;padding:24px 18px 60px;background:#060e1a}
+.lf-fly.lf-static .lf-sec{max-width:640px;margin:0 auto 22px;padding:22px 20px;border:1px solid #ffffff22;border-radius:22px;background:#ffffff0a}
+.lf-fly.lf-static img{width:100%;max-width:240px;border-radius:18px;display:block;margin:0 auto 14px}
