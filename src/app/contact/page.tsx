@@ -20,6 +20,7 @@ export default async function ContactPage() {
         title="طلب موعد"
         crumb="طلب موعد"
         description="أرسل بياناتك وطلبك، وسيقوم فريق المكتب بالتواصل معك لتحديد الموعد المناسب وتأكيده."
+        image="/img/library.jpg"
       />
 
       <section className="py-16 md:py-24">

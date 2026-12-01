@@ -6,6 +6,7 @@ import { listArticles } from "@/lib/content";
 import { formatArDate } from "@/lib/utils";
 import { Newspaper, Search } from "lucide-react";
 import { parseTags } from "@/features/articles/tags";
+import { IconPanel } from "@/components/media-panel";
 
 export const dynamic = "force-dynamic";
 
@@ -84,9 +85,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
                         ) : null}
                       </span>
                     ) : (
-                      <span className="ink-surface grid aspect-[16/9] place-items-center">
-                        <Newspaper className="text-steel-500/50" size={44} />
-                      </span>
+                      <IconPanel icon="Newspaper" className="aspect-[16/9]" />
                     )}
                     <span className="flex flex-1 flex-col p-6">
                       <span className="text-xs text-steel-600">{formatArDate(a.createdAt)}</span>
